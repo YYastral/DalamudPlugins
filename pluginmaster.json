@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "YYastral",
+    "Name": "Calyx · 赛博研究员桌宠",
+    "InternalName": "Calyx.Dalamud",
+    "AssemblyVersion": "0.12.28.0",
+    "Punchline": "双形态赛博研究员桌宠，集成深度游戏感知、全职业语音与 Soil WebView v3 终端。",
+    "Description": "基于 Calyx v2.1 移植的国服 Soil (API 15 / .NET 10) 专属 Dalamud 插件。轻量化 ImGui 桌宠本体支持双形态切换、4 层骨骼侧身行走、弹簧物理、搓头蓄能、162 条三语语音、双轨 Edge TTS、语音与气泡优先级仲裁、原生 HUD 锚定及后台 30Hz 低功耗；WebView v3 赛博控制终端按需启动并自动回收，内置深度游戏事件感知、全职业 37 项专属语音与台词工坊。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "companion",
+      "pet",
+      "overlay",
+      "webview",
+      "tts",
+      "cyber",
+      "hud"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/YYastral/DalamudPlugins",
+    "DownloadLinkInstall": "https://github.com/YYastral/DalamudPlugins/releases/download/Calyx.Dalamud-v0.12.28/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/YYastral/DalamudPlugins/releases/download/Calyx.Dalamud-v0.12.28/latest.zip"
+  }
+]
