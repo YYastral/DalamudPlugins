@@ -3,7 +3,7 @@
     "Author": "YYastral",
     "Name": "Calyx · 赛博研究员桌宠",
     "InternalName": "Calyx.Dalamud",
-    "AssemblyVersion": "0.12.29.0",
+    "AssemblyVersion": "0.12.30.0",
     "Punchline": "双形态赛博研究员桌宠，集成深度游戏感知、全职业语音与 Soil WebView v3 终端。",
     "Description": "基于 Calyx v2.1 移植的国服 Soil (API 15 / .NET 10) 专属 Dalamud 插件。轻量化 ImGui 桌宠本体支持双形态切换、4 层骨骼侧身行走、弹簧物理、搓头蓄能、162 条三语语音、Dalamud 原生 IAudioProvider (XAudio2) 与双轨 Edge TTS、语音与气泡优先级仲裁、原生 HUD 与任意位置锚定及后台 30Hz 低功耗；WebView v3 赛博控制终端按需启动并自动回收，内置深度游戏事件感知、全职业 37 项专属语音与台词工坊。",
     "ApplicableVersion": "any",
@@ -23,9 +23,9 @@
     "LoadPriority": 0,
     "AcceptsFeedback": true,
     "IconUrl": "https://raw.githubusercontent.com/YYastral/DalamudPlugins/main/icons/Calyx.Dalamud.png",
-    "Changelog": "v0.12.29\n- 迁移至 Dalamud 26-12-29-01 (15.0.5.0) 原生 IAudioProvider (XAudio2) 音频引擎，移除 NAudio 依赖\n- 新增「游戏混音通道」设置（Voice / System / SoundEffects / Global / None），原生联动游戏音量与后台静音，抢占语音支持 80ms 平滑淡出\n- 新增「任意位置锚定（拖拽即固定）」选项（支持终端、右键菜单与 /calyx anchor pin），拖拽松手即固定且巡逻自动归位\n- 修复双向巡逻在折返停顿期间偶发瞬移回起点及中途重触发异常",
+    "Changelog": "v0.12.30\n- 新增「随游戏启动自动显示桌宠」自启开关（AutoStart，默认开启；关闭时启动跳过开机问候并保持隐藏直至手动呼出，覆盖 WebView 终端与 ImGui 回退窗口）\n- 新增「待机晃动幅度」滑动条（0%–200%，默认 100%，同步缩放呼吸起伏与待机摇摆，0% 完全静止，覆盖双形态与双端配置界面）\n- 优化英/日双语 Edge Neural TTS 声线参数（en-GB-RyanNeural -1%/+14Hz、ja-JP-KeitaNeural -2%/+13Hz）并重制 108 条英/日语音，与中文声线统一；动态 TTS 缓存键纳入 voice/rate/pitch\n- 配置结构升级至 v5（自动无损迁移旧版 v4 配置）",
     "RepoUrl": "https://github.com/YYastral/DalamudPlugins",
-    "DownloadLinkInstall": "https://github.com/YYastral/DalamudPlugins/releases/download/Calyx.Dalamud-v0.12.29/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/YYastral/DalamudPlugins/releases/download/Calyx.Dalamud-v0.12.29/latest.zip"
+    "DownloadLinkInstall": "https://github.com/YYastral/DalamudPlugins/releases/download/Calyx.Dalamud-v0.12.30/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/YYastral/DalamudPlugins/releases/download/Calyx.Dalamud-v0.12.30/latest.zip"
   }
 ]
